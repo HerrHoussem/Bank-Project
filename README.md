@@ -2,10 +2,7 @@
 
 
 <div align="center">
-
-![Dinaro Logo](<img width="663" height="652" alt="image" src="https://github.com/user-attachments/assets/124b52d6-b8f0-4022-853d-a9069d777ff0" />
-)
-<img width="1553" height="367" alt="image" src="https://github.com/user-attachments/assets/b1a2521f-8809-4994-a440-ca02009ffe1f" />
+<img width="663" height="652" alt="image" src="https://github.com/user-attachments/assets/592696a7-f3cc-4d0a-80c6-9da6af2b353d" /> 
 <img width="1835" height="777" alt="image" src="https://github.com/user-attachments/assets/c8fc688c-cbcc-494c-8a45-fe3007a19192" />
 <img width="1792" height="774" alt="image" src="https://github.com/user-attachments/assets/8912467e-6838-4089-9af2-e2b7c9f4d336" />
 
