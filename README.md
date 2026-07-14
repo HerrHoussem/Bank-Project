@@ -3,7 +3,8 @@
 
 <div align="center">
 
-![Dinaro Logo](images/dinaro-logo.png)
+![Dinaro Logo](<img width="663" height="652" alt="image" src="https://github.com/user-attachments/assets/124b52d6-b8f0-4022-853d-a9069d777ff0" />
+)
 <img width="1553" height="367" alt="image" src="https://github.com/user-attachments/assets/b1a2521f-8809-4994-a440-ca02009ffe1f" />
 <img width="1835" height="777" alt="image" src="https://github.com/user-attachments/assets/c8fc688c-cbcc-494c-8a45-fe3007a19192" />
 <img width="1792" height="774" alt="image" src="https://github.com/user-attachments/assets/8912467e-6838-4089-9af2-e2b7c9f4d336" />
@@ -153,36 +154,6 @@ Bank-Project/
 
 ---
 
-## 📷 Screenshots
-
-### Homepage
-
-Add screenshot here:
-
-```markdown
-![Homepage](images/homepage.png)
-```
-
-### Marketplace
-
-```markdown
-![Marketplace](images/marketplace.png)
-```
-
-### Order Tracking
-
-```markdown
-![Tracking](images/tracking.png)
-```
-
-### Mobile Version
-
-```markdown
-![Mobile](images/mobile.png)
-```
-
----
-
 ## 🔐 Future Roadmap
 
 Planned Features:
@@ -214,26 +185,7 @@ It does not process real financial transactions, banking operations, escrow serv
 
 ---
 
-## 👨‍💻 Author
 
-### Houssem Eddine Bousseliou
-
-Azure Engineer | Cloud Specialist | Web Developer
-
-GitHub:
-https://github.com/HerrHoussem
-
----
-
-## ⭐ Support
-
-If you like this project:
-
-⭐ Star the repository
-
-🍴 Fork the repository
-
-📢 Share feedback and suggestions
 
 ---
 
