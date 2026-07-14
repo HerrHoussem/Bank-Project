@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dinaro - secure EUR to DZD exchange marketplace prototype with escrow protection, verified users, trust scores, and a premium fintech design." />
+  <title>Dinaro | Exchange With Confidence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar">
+      <div class="container nav-content">
+        <a href="#top" class="logo" aria-label="Dinaro Home">
+          <span class="logo-icon">D</span>
+          <span>Dinaro</span>
+        </a>
+
+        <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#market">Market</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#calculator">Calculator</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#join">Join Beta</a></li>
+        </ul>
+
+        <a href="#join" class="nav-btn">Early Access</a>
+      </div>
+    </nav>
+
+    <div class="market-ticker" aria-label="Market ticker sample data">
+      <span><strong>EUR/DZD</strong> 320.14 <em class="up">▲ 1.22%</em></span>
+      <span><strong>USD/DZD</strong> 271.88 <em class="down">▼ 0.24%</em></span>
+      <span><strong>24h Volume</strong> €284,000</span>
+      <span><strong>Trades Today</strong> 1,248</span>
+    </div>
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow"><span></span> Verified Escrow Marketplace</div>
+          <h1>Exchange EUR &amp; DZD with <span>confidence.</span></h1>
+          <p class="hero-description">Dinaro is a premium fintech prototype for secure Euro to Algerian Dinar exchange. Verified identities, escrow-style protection, trust scores, and transparent order tracking in one modern marketplace.</p>
+          <div class="hero-buttons">
+            <a href="#calculator" class="btn btn-primary">Try Calculator</a>
+            <a href="#market" class="btn btn-secondary">Explore Platform</a>
+          </div>
+          <div class="trust-row">
+            <span>Prototype only</span>
+            <span>No live banking</span>
+            <span>No real escrow or KYC</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Dinaro wallet preview">
+          <div class="wallet-card">
+            <div class="wallet-header">
+              <div>
+                <span class="label">Wallet Balance</span>
+                <h2>€1,250.00</h2>
+              </div>
+              <span class="verified">Verified</span>
+            </div>
+
+            <div class="wallet-grid">
+              <div><span>Trust Score</span><strong>98/100</strong></div>
+              <div><span>Rate</span><strong>320.15</strong></div>
+              <div><span>Orders</span><strong>3</strong></div>
+              <div><span>Reserved</span><strong>€300</strong></div>
+            </div>
+
+            <div class="order-preview">
+              <div class="order-top">
+                <span>Order #DN-20481</span>
+                <strong>€100 → 32,000 DZD</strong>
+              </div>
+              <div class="progress"><span style="width:72%"></span></div>
+              <div class="progress-labels">
+                <span class="done">Matched</span>
+                <span class="done">Proof</span>
+                <span class="active">Confirming</span>
+                <span>Released</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><h3>14,528</h3><p>Verified Users</p></div>
+        <div class="stat"><h3>€4.8M</h3><p>Exchange Volume</p></div>
+        <div class="stat"><h3>99.7%</h3><p>Successful Trades</p></div>
+        <div class="stat"><h3>3 min</h3><p>Average Settlement</p></div>
+      </div>
+    </section>
+
+    <section class="calculator-section" id="calculator">
+      <div class="container calculator-grid">
+        <div>
+          <div class="section-kicker">Live Calculator</div>
+          <h2>Know the DZD amount before accepting a trade.</h2>
+          <p>Dinaro makes the exchange result clear before the buyer or seller commits. Type the EUR amount and preview the estimated DZD value instantly.</p>
+        </div>
+        <div class="calculator-card">
+          <label for="eurInput">Amount in EUR</label>
+          <div class="input-group">
+            <span>€</span>
+            <input type="number" id="eurInput" value="100" min="1" step="1" />
+          </div>
+          <div class="rate-line"><span>Sample rate</span><strong>320 DZD / EUR</strong></div>
+          <div class="result-card">
+            <span>Receive</span>
+            <h3 id="result">32,000 DZD</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="container">
+        <div class="section-kicker">How it works</div>
+        <h2 class="section-title">A transparent flow from offer to release.</h2>
+        <div class="steps-grid">
+          <article><span>01</span><h3>Create Offer</h3><p>The seller lists EUR and the amount appears reserved in the wallet preview.</p></article>
+          <article><span>02</span><h3>Buyer Accepts</h3><p>The buyer sees the rate, trust score, payment details, and confirmed order terms.</p></article>
+          <article><span>03</span><h3>Proof Uploaded</h3><p>The payment receipt is attached to the order timeline for evidence-based review.</p></article>
+          <article><span>04</span><h3>Release or Dispute</h3><p>The seller confirms receipt or the order moves to a structured dispute review.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="marketplace" id="market">
+      <div class="container market-grid">
+        <div>
+          <div class="section-kicker">Marketplace</div>
+          <h2>Verified users only, with trust signals visible before you click.</h2>
+          <p>No more relying on screenshots and private messages. Dinaro presents buyer/seller context, trade history, status, and trust scores inside one clean fintech interface.</p>
+          <div class="bank-tags" aria-label="Supported rails sample list">
+            <span>CCP</span><span>BaridiMob</span><span>BNA</span><span>BEA</span><span>CNEP</span><span>Wise</span><span>Revolut</span>
+          </div>
+        </div>
+
+        <div class="offers">
+          <div class="offers-header"><h3>Open Offers</h3><span>EUR → DZD</span></div>
+          <div class="offer">
+            <div class="user"><div class="avatar">AB</div><div><strong>A. Benali</strong><p>98 Trust Score • 728 Trades</p></div></div>
+            <div class="offer-value"><h3>€100</h3><p>32,000 DZD</p></div><button type="button">Accept</button>
+          </div>
+          <div class="offer">
+            <div class="user"><div class="avatar gold">SK</div><div><strong>S. Kaci</strong><p>99 Trust Score • 1,204 Trades</p></div></div>
+            <div class="offer-value"><h3>€50</h3><p>15,900 DZD</p></div><button type="button">Accept</button>
+          </div>
+          <div class="offer">
+            <div class="user"><div class="avatar green">MH</div><div><strong>M. Haddad</strong><p>91 Trust Score • 214 Trades</p></div></div>
+            <div class="offer-value"><h3>€200</h3><p>63,600 DZD</p></div><button type="button">Accept</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="security" id="security">
+      <div class="container">
+        <div class="section-kicker">Trust &amp; Security</div>
+        <h2 class="section-title">Security signals users can understand quickly.</h2>
+        <div class="security-grid">
+          <div class="security-card"><div class="icon">🔒</div><h3>Escrow Protected</h3><p>Funds are represented as held until both parties complete the expected actions.</p></div>
+          <div class="security-card"><div class="icon">🪪</div><h3>Verified Users</h3><p>KYC-style verification helps make the marketplace feel safer and more accountable.</p></div>
+          <div class="security-card"><div class="icon">⚖️</div><h3>Dispute Resolution</h3><p>A structured review flow keeps receipts, timestamps, and order history together.</p></div>
+          <div class="security-card"><div class="icon">📊</div><h3>Trust Scores</h3><p>Reputation is based on visible trade activity and successful order completion.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mobile-preview">
+      <div class="container mobile-grid">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-header"><h3>Dinaro</h3><span>€950</span></div>
+            <div class="phone-card"><small>Today's Rate</small><h2>320.15</h2><p>DZD per EUR</p></div>
+            <div class="phone-card"><small>Active Order</small><h2>DN-20481</h2><p>Waiting seller confirmation</p></div>
+            <div class="phone-actions"><button>Buy EUR</button><button>Sell EUR</button></div>
+          </div>
+        </div>
+        <div>
+          <div class="section-kicker">Mobile Ready</div>
+          <h2>Built for the way people actually exchange money.</h2>
+          <p>Most users will browse offers, upload proof, and track order status from mobile devices. Dinaro keeps the experience fast, clear, and responsive across screen sizes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="join">
+      <div class="container cta-box">
+        <div>
+          <div class="section-kicker">Private Beta</div>
+          <h2>Join Dinaro Beta</h2>
+          <p>Register your interest and be among the first users invited. This is a prototype page only and does not process real transfers, escrow, KYC, or banking services.</p>
+        </div>
+        <form class="beta-form" onsubmit="event.preventDefault(); showBetaMessage();">
+          <input id="betaEmail" type="email" placeholder="you@email.com" required />
+          <button type="submit">Request Access</button>
+          <small id="betaMessage" aria-live="polite"></small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <button class="ai-assistant" id="aiButton" type="button">Ask Dinaro AI</button>
+  <div class="ai-panel" id="aiPanel" aria-hidden="true">
+    <strong>Dinaro AI</strong>
+    <p>Ask about escrow, KYC, disputes, trust scores, or order tracking.</p>
+    <span>How does escrow work?</span>
+    <span>What happens in a dispute?</span>
+    <span>Is this a live service?</span>
+  </div>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><h3>Dinaro</h3><p>Exchange with Confidence.</p></div>
+      <div><h4>Product</h4><a href="#market">Marketplace</a><a href="#calculator">Calculator</a><a href="#how">Order Tracking</a></div>
+      <div><h4>Legal</h4><a href="#">Terms</a><a href="#">Privacy</a><a href="#">AML Policy</a><a href="#">KYC Policy</a></div>
+      <div><h4>Support</h4><a href="#">Help Center</a><a href="#security">Security Center</a><a href="#">Contact</a></div>
+    </div>
+    <div class="container copyright">© 2026 Dinaro. Prototype only — no live financial service is provided.</div>
+  </footer>
+
+  <script>
+    const eurInput = document.getElementById('eurInput');
+    const result = document.getElementById('result');
+    const rate = 320;
+
+    function updateExchange(){
+      const value = Number(eurInput.value || 0);
+      result.innerText = (value * rate).toLocaleString('en-US') + ' DZD';
+    }
+    eurInput.addEventListener('input', updateExchange);
+    updateExchange();
+
+    const mobileMenu = document.getElementById('mobileMenu');
+    const navLinks = document.getElementById('navLinks');
+    mobileMenu.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      mobileMenu.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    const aiButton = document.getElementById('aiButton');
+    const aiPanel = document.getElementById('aiPanel');
+    aiButton.addEventListener('click', () => {
+      const isOpen = aiPanel.classList.toggle('open');
+      aiPanel.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+    });
+
+    function showBetaMessage(){
+      document.getElementById('betaMessage').innerText = 'Thanks — saved in this prototype only.';
+      document.getElementById('betaEmail').value = '';
+    }
+  </script>
+</body>
+</html>
