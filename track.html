@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Track a Dinaro order with a premium fintech order status page." />
+  <title>Dinaro | Track Order</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="track.css" />
+</head>
+<body>
+  <div class="background-glow" aria-hidden="true"></div>
+
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" aria-label="Back to Dinaro home">
+        <span class="logo-icon">D</span>
+        <span>Dinaro</span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html">Home</a>
+        <a href="index.html#market">Marketplace</a>
+        <a href="index.html#security">Security</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-topline">Order tracking center</div>
+          <h1>Track your <span>Dinaro</span> order.</h1>
+          <p>Enter an order ID to view transaction progress, payment proof status, seller confirmation, and escrow-style release information. This is a prototype page only.</p>
+
+          <form class="search-box" onsubmit="event.preventDefault(); updateOrder();">
+            <input id="orderInput" type="text" value="DN-20481" placeholder="Enter Order ID" aria-label="Order ID" />
+            <button type="submit">Track Order</button>
+          </form>
+
+          <div class="order-card" id="orderCard">
+            <div class="order-card-header">
+              <span class="badge">Awaiting Seller Confirmation</span>
+              <span class="updated">Last update: 09:41</span>
+            </div>
+
+            <div class="order-title-row">
+              <div>
+                <span class="small-label">Order ID</span>
+                <h2 id="orderId">DN-20481</h2>
+              </div>
+              <div class="amount-pill">€100 → 32,000 DZD</div>
+            </div>
+
+            <div class="order-grid">
+              <div class="stat"><span>Buyer</span><h3>H. User</h3><p>Verified</p></div>
+              <div class="stat"><span>Seller</span><h3>A. Benali</h3><p>98/100 trust</p></div>
+              <div class="stat"><span>EUR Amount</span><h3>€100</h3><p>Reserved</p></div>
+              <div class="stat"><span>DZD Amount</span><h3>32,000</h3><p>BaridiMob sample</p></div>
+            </div>
+
+            <div class="progress-section">
+              <div class="progress-head">
+                <h3>Order progress</h3>
+                <strong>72%</strong>
+              </div>
+              <div class="progress-bar"><span></span></div>
+              <p class="progress-text">The buyer uploaded payment proof. Dinaro is waiting for seller confirmation before release.</p>
+            </div>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="circle complete">✓</div>
+                <div><h4>Offer accepted</h4><p>09:12 — Buyer accepted the seller offer and the order was opened.</p></div>
+              </div>
+              <div class="timeline-item">
+                <div class="circle complete">✓</div>
+                <div><h4>DZD sent</h4><p>09:38 — Buyer marked the DZD transfer as sent using BaridiMob sample flow.</p></div>
+              </div>
+              <div class="timeline-item">
+                <div class="circle complete">✓</div>
+                <div><h4>Proof uploaded</h4><p>09:41 — Receipt uploaded successfully and attached to the order timeline.</p></div>
+              </div>
+              <div class="timeline-item">
+                <div class="circle current">●</div>
+                <div><h4>Seller confirmation</h4><p>Waiting for seller confirmation. If not confirmed, the order can move to dispute review.</p></div>
+              </div>
+              <div class="timeline-item">
+                <div class="circle pending">5</div>
+                <div><h4>EUR released</h4><p>Pending completion. EUR is released only after confirmation in this prototype flow.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="notice">
+            <strong>Prototype notice:</strong> This page does not track real payments, escrow, KYC, or banking activity. All data shown is sample data for your Dinaro project.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© 2026 Dinaro. Exchange with Confidence.</p>
+      <a href="index.html">Back to Home</a>
+    </div>
+  </footer>
+
+  <script>
+    function updateOrder(){
+      const input = document.getElementById('orderInput');
+      const orderId = document.getElementById('orderId');
+      const value = input.value.trim() || 'DN-20481';
+      orderId.textContent = value.toUpperCase();
+    }
+  </script>
+</body>
+</html>

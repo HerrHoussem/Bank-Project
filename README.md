@@ -1,15 +1,14 @@
-# Dinaro Bank Project
+# Dinaro Track Page
 
-Premium fintech landing page prototype for Dinaro.
+This ZIP contains a complete order tracking page for your Dinaro Bank Project.
 
 ## Files
-- index.html
-- style.css
+- track.html
+- track.css
 
 ## How to use
-1. Upload both files to your GitHub repository.
-2. Make sure index.html and style.css are in the same folder.
-3. Open the website using GitHub Pages or locally in your browser.
+1. Extract the ZIP.
+2. Upload `track.html` and `track.css` to the same folder as your `index.html` in GitHub.
+3. Open `track.html` or link to it from your homepage.
 
-## Important
-This is a prototype only. It does not provide real banking, escrow, KYC, or money transfer services.
+Prototype only: no real payments, escrow, KYC, or banking services are connected.
